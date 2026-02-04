@@ -1,0 +1,15 @@
+type (
+	UserRequest {
+		Id int64 `path:"id"`
+	}
+	UserResponse {
+		Id     int64  `json:"id"`
+		Name   string `json:"name"`
+		Gender string `json:"gender"`
+	}
+)
+
+service user-api {
+	@handler GetUserInfo
+	get /user/:id (UserRequest) returns (UserResponse)
+}
