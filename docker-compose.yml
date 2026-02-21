@@ -26,7 +26,6 @@ services:
         - --initial-advertise-peer-urls=http://0.0.0.0:2380
         - --listen-peer-urls=http://0.0.0.0:2380
         - --initial-cluster=default=http://0.0.0.0:2380
-        - --allow-none-authentication
       ports:
         - "2379:2379"
         - "2380:2380"
