@@ -54,7 +54,7 @@ save() {
     fi
     
     git commit -m "$msg"
-    git push origin main
+    git push origin master
     
     if [ $? -eq 0 ]; then
         echo -e "${GREEN}✅ 同 * 步 * 成 * 功 ！${NC}"
